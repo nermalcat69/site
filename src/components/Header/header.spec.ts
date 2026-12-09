@@ -7,11 +7,3 @@ test.beforeEach(async ({ page }) => {
 test("has title", async ({ page }) => {
   await expect(page).toHaveTitle("Arjun Aditya");
 });
-
-test("changes theme", async ({ page }) => {
-  const themeToggle = page.locator("[data-theme-toggle]");
-  await themeToggle.click();
-  await expect(page.locator("body")).toHaveClass("dark");
-  await themeToggle.click();
-  await expect(page.locator("body")).not.toHaveClass("dark");
-});

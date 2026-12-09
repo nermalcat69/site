@@ -4,7 +4,7 @@ import mdx from "@astrojs/mdx";
 import react from "@astrojs/react";
 import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
-import { defineConfig } from "astro/config";
+import { defineConfig, fontProviders } from "astro/config";
 import expressiveCode from "astro-expressive-code";
 import autoprefixer from "autoprefixer";
 import cssnano from "cssnano";
@@ -51,13 +51,23 @@ export default defineConfig({
   experimental: {
     fonts: [
       {
-        provider: "local",
-        name: "HEX Franklin",
+        provider: fontProviders.fontsource(),
+        name: "Inter",
         cssVariable: "--font-sans",
+        fallbacks: ["sans-serif"],
+        weights: ["100 900"],
+        styles: ["normal"],
+      },
+      {
+        provider: "local",
+        name: "Bricolage Grotesque",
+        cssVariable: "--font-display",
         fallbacks: ["sans-serif"],
         variants: [
           {
-            src: ["./src/fonts/HEX_Franklin_v0.3_Variable.woff2"],
+            src: ["./src/fonts/Bricolage.woff2"],
+            weight: "200 800",
+            style: "normal",
           },
         ],
       },

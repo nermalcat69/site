@@ -1,6 +1,5 @@
 ---
 import Center from "../Center.astro";
-import { SubscribeForm } from "../Subscribe/SubscribeForm";
 ---
 
 <footer>
@@ -8,7 +7,7 @@ import { SubscribeForm } from "../Subscribe/SubscribeForm";
     <div class="content">
       <div class="links">
         <a href="https://archived.arjunaditya.xyz" target="_blank" data-fathom="footer-link">Archived Site</a>
-        <a href="https://instagram.com/arjun_sustains" target="_blank" data-fathom="footer-link">Instagram</a>
+        <a href="https://instagram.com/arjun.dmg" target="_blank" data-fathom="footer-link">Instagram</a>
         <a href="https://www.youtube.com/@GrayCupLab" data-fathom="footer-link">RSS</a>
         <a href="/colophon" data-fathom="footer-link">Colophon</a>
       </div>
@@ -38,9 +37,6 @@ import { SubscribeForm } from "../Subscribe/SubscribeForm";
         <span class="emoji">🍊</span>
         <p>Stay Hydrated</p>
       </div>
-      <div class="subscribe">
-        <SubscribeForm />
-      </div>
     </div>
   </Center>
 </footer>
@@ -50,16 +46,15 @@ import { SubscribeForm } from "../Subscribe/SubscribeForm";
     font-size: var(--step-0);
     padding-block: var(--space-2xl);
     width: 100%;
-    border-top: 1px solid var(--gray-6);
   }
 
   .content {
     display: grid;
-    grid-template: "links1 links2 form" 1fr "banner banner form" auto / 0.5fr 0.5fr 2fr;
+    grid-template: "links1 links2" 1fr "banner banner" auto / 0.5fr 0.5fr;
     gap: var(--space-m) var(--space-xl);
 
     @media (width < 650px) {
-      grid-template: "form form" "links1 links2" "banner banner" / 1fr 1fr;
+      grid-template: "links1 links2" "banner banner" / 1fr 1fr;
       gap: var(--space-xl);
     }
   }
@@ -111,10 +106,6 @@ import { SubscribeForm } from "../Subscribe/SubscribeForm";
     .emoji {
       transform: scale(1.3) translateY(0.01em);
     }
-  }
-
-  .subscribe {
-    grid-area: form;
   }
 </style>
 

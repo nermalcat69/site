@@ -4,7 +4,7 @@
 
 :root {
   interpolate-size: allow-keywords;
-  color-scheme: light dark;
+  color-scheme: light;
 }
 
 html {
@@ -98,14 +98,14 @@ a {
   text-underline-offset: max(0.1em, 2.5px);
   transition:
     text-decoration-color 0.2s ease-in-out,
-    font-weight 0.2s ease-in-out;
+    color 0.2s ease-in-out;
 }
 
 @media (hover: hover) {
   a:hover,
   a:focus {
-    text-decoration-color: var(--gray-11);
-    font-weight: var(--font-weight-bold);
+    text-decoration-color: var(--blue-11);
+    color: var(--blue-11);
   }
 }
 
