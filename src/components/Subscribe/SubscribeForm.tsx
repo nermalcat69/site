@@ -11,7 +11,7 @@ export const SubscribeForm = () => {
           </div>
         </div>
         <a
-          href="https://graycup.org"
+          href="https://graycup.com"
           target="_blank"
           rel="noopener dofollow"
           className="nolink"
