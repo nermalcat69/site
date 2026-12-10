@@ -1,7 +1,6 @@
 ---
 
-import { Image } from "astro:assets";
-import arjunImage from "../assets/arjun.jpg";
+import arjunImage from "../assets/arjun.webp";
 import Center from "../components/Center.astro";
 import "../styles/global.css";
 import BaseLayout from "../layouts/BaseLayout.astro";
@@ -16,7 +15,13 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     <Center>
       <h1 class="visuallyhidden">Arjun Aditya, sustainable programmer and founder</h1>
       <div class="portrait">
-        <Image src={arjunImage} alt="Arjun Aditya standing in a pine forest" width={1600} loading="eager" />
+        <img
+          src={arjunImage.src}
+          width={arjunImage.width}
+          height={arjunImage.height}
+          alt="Arjun Aditya standing in a pine forest"
+          fetchpriority="high"
+        />
       </div>
       <div class="intro">
         <p class="description">
